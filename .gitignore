@@ -212,3 +212,5 @@ models/
 *.safetensors
 # local test output
 artifacts/
+
+.DS_Store
